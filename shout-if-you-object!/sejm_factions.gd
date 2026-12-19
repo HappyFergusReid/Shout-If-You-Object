@@ -55,38 +55,33 @@ class Faction:
 
 
 # na start sa w sejmie
-var faction_magnaci: Faction = Faction.new("magnaci","",true,120,{
-	"rural_tax":-2, "ballance_of_power":-1, "security":1, "education":0, "industry_tax":2
+var faction_magnaci: Faction = Faction.new("magnaci","",true,110,{
+	"rural_tax":-2, "balance_of_power":-1, "security":1, "education":0, "industry_tax":2, "army":-1, "industry":-1
 },-1) # <-- agent opinion
-var faction_jurgieltnicy: Faction = Faction.new("jurgieltnicy","",true,80,{
-	"rural_tax":-2, "ballance_of_power":-3, "security":0, "education":-1, "industry_tax":1
+var faction_jurgieltnicy: Faction = Faction.new("jurgieltnicy","",true,55,{
+	"rural_tax":-2, "balance_of_power":-3, "security":0, "education":-1, "industry_tax":1, "army":-3, "industry":-3
 },-2) # <-- agent opinion
 var faction_reformatorzy: Faction = Faction.new("reformatorzy","",true,45,{
-	"rural_tax":-1, "ballance_of_power":1, "security":2, "education":3, "industry_tax":-1
+	"rural_tax":-1, "balance_of_power":1, "security":2, "education":3, "industry_tax":-1, "army":3, "industry":1
 },1) # <-- agent opinion
-var faction_niezalezni: Faction = Faction.new("niezależna szlachta średnia","",true,40,{
-	"rural_tax":-1, "ballance_of_power":-1, "security":1, "education":0, "industry_tax":0
+var faction_niezalezni: Faction = Faction.new("niezależna szlachta średnia","",true,65,{
+	"rural_tax":-2, "balance_of_power":-1, "security":1, "education":0, "industry_tax":0, "army":0, "industry":0
 },0) # <-- agent opinion
-var faction_lojalisci: Faction = Faction.new("lojaliści","",true,15,{
-	"rural_tax":-1, "ballance_of_power":2, "security":2, "education":0, "industry_tax":0
+var faction_lojalisci: Faction = Faction.new("lojaliści","",true,10,{
+	"rural_tax":-1, "balance_of_power":2, "security":2, "education":0, "industry_tax":0, "army":2, "industry":0
 },2) # <-- agent opinion
+var faction_biedota: Faction = Faction.new("uboga szlachta","",true,15,{
+	"rural_tax":-4, "balance_of_power":0, "security":2, "education":1, "industry_tax":1, "army":0, "industry":0
+},0) # <-- agent opinion
 
 #na start nie ma ich w sejmie
 var faction_kapitalisci: Faction = Faction.new("stronnictwo przemysłowe","",false,0,{
-	"rural_tax":1, "ballance_of_power":0, "security":1, "education":2, "industry_tax":-2
+	"rural_tax":1, "balance_of_power":0, "security":1, "education":2, "industry_tax":-3, "army":3, "industry":4
 },1) # <-- agent opinion
-var faction_biedota: Faction = Faction.new("uboga szlachta","",false,0,{
-	"rural_tax":-3, "ballance_of_power":0, "security":1, "education":0, "industry_tax":1
-},0) # <-- agent opinion
 
 
-#przykłady praw
-# {"rural_tax":1, "security":1}
-# {"rural_tax":-1}
-# {"ballance_of_power":2}
-# {"industry_tax":2, "education":2}
-# {"rural_tax":1, "industry_tax":-1}
-# {"rural_tax":-1, "industry_tax":2, "education":2, "ballance_of_power":1}
+
+
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:

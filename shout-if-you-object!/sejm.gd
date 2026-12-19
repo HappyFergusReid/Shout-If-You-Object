@@ -6,7 +6,8 @@ var sejm_all_factions = [ # factions that are curently in sejm, not all exsiting
 	SejmFactions.faction_jurgieltnicy,
 	SejmFactions.faction_reformatorzy,
 	SejmFactions.faction_niezalezni,
-	SejmFactions.faction_lojalisci
+	SejmFactions.faction_lojalisci,
+	SejmFactions.faction_biedota
 ]
 
 func call_vote(law_tags):
@@ -37,7 +38,7 @@ func _ready() -> void:
 	print("")
 	
 	print("głosowanie na: znacznie wyższe podatki dla schlachy aby powolac komisje policji obojga narodow")
-	print(call_vote({"rural_tax":2, "security":3, "ballance_of_power":1}))
+	print(call_vote({"rural_tax":2, "security":3, "balance_of_power":1}))
 	print("")
 	
 	print("głosowanie na: ciecie wydatkow na edukacjie aby zmniejszyc podatki dla szlachty")
